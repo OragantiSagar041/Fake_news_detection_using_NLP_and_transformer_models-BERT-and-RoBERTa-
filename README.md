@@ -1,0 +1,2 @@
+# Fake_news_detection_using_NLP_and_transformer_models-BERT-and-RoBERTa-
+This Project entitled "Fake_news_detection_using_nlp_and_transformer_models(BERT and RoBERTa)" where we detect the fake and real news based on the data. In this project we use 'fake_true_news_dataset' which is secondary data taken from Kaggle and i used NLP and Transformation models such as BERT and RoBERTa for text classification and streamlit 
